@@ -1,0 +1,92 @@
+{
+  "source": "CPCB India AQI Standard",
+  "reference": "https://cpcb.nic.in/",
+  "note": "Breakpoint concentrations for each pollutant used to compute sub-index",
+  "aqi_categories": [
+    { "range": [0,   50],  "category": "Good",                        "color": "#00E400", "health": "Air quality is satisfactory." },
+    { "range": [51,  100], "category": "Satisfactory",                "color": "#92D050", "health": "Minor discomfort to sensitive people." },
+    { "range": [101, 200], "category": "Moderately Polluted",         "color": "#FFFF00", "health": "Breathing discomfort to people with lung/heart disease." },
+    { "range": [201, 300], "category": "Poor",                        "color": "#FF7E00", "health": "Breathing discomfort to most people on prolonged exposure." },
+    { "range": [301, 400], "category": "Very Poor",                   "color": "#FF0000", "health": "Respiratory illness on prolonged exposure." },
+    { "range": [401, 500], "category": "Severe",                      "color": "#99004C", "health": "Affects healthy people; seriously impacts those with disease." }
+  ],
+  "breakpoints": {
+    "PM2.5": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 30,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 31,  "BPHi": 60,  "ILo": 51,  "IHi": 100 },
+        { "BPLo": 61,  "BPHi": 90,  "ILo": 101, "IHi": 200 },
+        { "BPLo": 91,  "BPHi": 120, "ILo": 201, "IHi": 300 },
+        { "BPLo": 121, "BPHi": 250, "ILo": 301, "IHi": 400 },
+        { "BPLo": 251, "BPHi": 500, "ILo": 401, "IHi": 500 }
+      ]
+    },
+    "PM10": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 50,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 51,  "BPHi": 100, "ILo": 51,  "IHi": 100 },
+        { "BPLo": 101, "BPHi": 250, "ILo": 101, "IHi": 200 },
+        { "BPLo": 251, "BPHi": 350, "ILo": 201, "IHi": 300 },
+        { "BPLo": 351, "BPHi": 430, "ILo": 301, "IHi": 400 },
+        { "BPLo": 431, "BPHi": 600, "ILo": 401, "IHi": 500 }
+      ]
+    },
+    "NO2": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 40,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 41,  "BPHi": 80,  "ILo": 51,  "IHi": 100 },
+        { "BPLo": 81,  "BPHi": 180, "ILo": 101, "IHi": 200 },
+        { "BPLo": 181, "BPHi": 280, "ILo": 201, "IHi": 300 },
+        { "BPLo": 281, "BPHi": 400, "ILo": 301, "IHi": 400 },
+        { "BPLo": 401, "BPHi": 800, "ILo": 401, "IHi": 500 }
+      ]
+    },
+    "SO2": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 40,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 41,  "BPHi": 80,  "ILo": 51,  "IHi": 100 },
+        { "BPLo": 81,  "BPHi": 380, "ILo": 101, "IHi": 200 },
+        { "BPLo": 381, "BPHi": 800, "ILo": 201, "IHi": 300 },
+        { "BPLo": 801, "BPHi": 1600,"ILo": 301, "IHi": 400 },
+        { "BPLo": 1601,"BPHi": 2100,"ILo": 401, "IHi": 500 }
+      ]
+    },
+    "CO": {
+      "unit": "mg/m³",
+      "bp": [
+        { "BPLo": 0,  "BPHi": 1,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 1,  "BPHi": 2,  "ILo": 51,  "IHi": 100 },
+        { "BPLo": 2,  "BPHi": 10, "ILo": 101, "IHi": 200 },
+        { "BPLo": 10, "BPHi": 17, "ILo": 201, "IHi": 300 },
+        { "BPLo": 17, "BPHi": 34, "ILo": 301, "IHi": 400 },
+        { "BPLo": 34, "BPHi": 50, "ILo": 401, "IHi": 500 }
+      ]
+    },
+    "O3": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 50,  "ILo": 0,   "IHi": 50  },
+        { "BPLo": 51,  "BPHi": 100, "ILo": 51,  "IHi": 100 },
+        { "BPLo": 101, "BPHi": 168, "ILo": 101, "IHi": 200 },
+        { "BPLo": 169, "BPHi": 208, "ILo": 201, "IHi": 300 },
+        { "BPLo": 209, "BPHi": 748, "ILo": 301, "IHi": 400 },
+        { "BPLo": 749, "BPHi": 1000,"ILo": 401, "IHi": 500 }
+      ]
+    },
+    "NH3": {
+      "unit": "µg/m³",
+      "bp": [
+        { "BPLo": 0,   "BPHi": 200, "ILo": 0,   "IHi": 50  },
+        { "BPLo": 201, "BPHi": 400, "ILo": 51,  "IHi": 100 },
+        { "BPLo": 401, "BPHi": 800, "ILo": 101, "IHi": 200 },
+        { "BPLo": 801, "BPHi": 1200,"ILo": 201, "IHi": 300 },
+        { "BPLo": 1201,"BPHi": 1800,"ILo": 301, "IHi": 400 },
+        { "BPLo": 1801,"BPHi": 2400,"ILo": 401, "IHi": 500 }
+      ]
+    }
+  }
+}
